@@ -1,0 +1,5 @@
+[
+null,
+{"id":1,"battlerName":"Actor1_1","characterIndex":2,"characterName":"SF_People1","classId":1,"equips":[1,1,2,3,0],"faceIndex":0,"faceName":"Actor1","traits":[],"initialLevel":1,"maxLevel":1,"name":"Thanh niên nghiêm túc","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"SF_Actor2_7","characterIndex":0,"characterName":"meomeot","classId":1,"equips":[0,0,0,3,0],"faceIndex":0,"faceName":"meomeofacet","traits":[],"initialLevel":1,"maxLevel":99,"name":"King","nickname":"","note":"","profile":""}
+]
